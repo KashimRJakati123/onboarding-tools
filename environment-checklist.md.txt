@@ -1,0 +1,13 @@
+# Environment Setup Checklist
+
+- VS Code installed
+- .NET SDK installed → `dotnet --version`: 8.0.413
+- Node.js installed → `node -v`: v22.15.0, `npm -v`: 11.3.0
+- Git installed → `git --version`: 2.51.0.windows.1
+- Azure Data Studio installed
+- VS Code Extensions:
+  - C#
+  - ESLint
+  - Prettier
+  - GitHub Copilot (trial)
+- Terminal basics: navigation, file ops, aliases practiced
